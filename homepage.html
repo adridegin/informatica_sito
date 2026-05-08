@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <title>San Marco Veterinaria</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+        <link rel="icon" href="Screenshot 2026-04-24 105955.png">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #fff;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #c40000;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar img {
+            width: 70px;
+        }
+
+        .nav-links a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: #ffb347;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, #ffffff, #ffffff);
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background: white;
+            color: #c40000;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hero button:hover {
+            transform: scale(1.05);
+        }
+
+        /* SERVIZI */
+        .services {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-family: 'Playfair Display', serif;
+            color: #c40000;
+        }
+
+        .service-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #fff;
+            width: 250px;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            color: #ff7a00;
+        }
+
+        /* CTA */
+        .cta {
+            background: #c40000;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .cta button {
+            margin-top: 15px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background: #ff7a00;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <img src="Screenshot_2026-04-24_105955_-_No_background-removebg-preview.png">
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Servizi</a>
+            <a href="#">Contatti</a>
+            <a href="login.html">Login</a>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>San Marco Veterinaria</h1>
+        <p>Il meglio per il tuo cucciolo</p>
+    </div>
+
+    <!-- SERVIZI -->
+    <div class="services">
+        <h2>I nostri servizi</h2>
+
+        <div class="service-container">
+            <div class="card">
+                <h3>Visite generali</h3>
+                <p>Controlli completi per la salute del tuo animale.</p>
+            </div>
+
+            <div class="card">
+                <h3>Vaccinazioni</h3>
+                <p>Protezione e prevenzione per ogni fase della vita.</p>
+            </div>
+
+            <div class="card">
+                <h3>Chirurgia</h3>
+                <p>Interventi sicuri con attrezzature moderne.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta">
+        <h2>Prenota ora una visita</h2>
+        <p>Il tuo animale merita il meglio</p>
+        <button onclick="location.href='registrazione.html'">Registrati</button>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2026 San Marco Veterinaria - Tutti i diritti riservati
+    </div>
+
+</body>
+
+</html>

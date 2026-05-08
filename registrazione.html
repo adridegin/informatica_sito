@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Registrati - San Marco Veterinaria</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="Screenshot 2026-04-24 105955.png">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #c40000;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .register-box {
+            background: #ffffff;
+            padding: 35px;
+            width: 340px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+            text-align: center;
+        }
+
+        .logo {
+            width: 300px;
+            margin-bottom: 10px;
+        }
+
+        .register-box h2 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+            font-size: 26px;
+            color: #ff7a00;
+            margin-bottom: 20px;
+        }
+
+        .register-box input {
+            width: 92%;
+            padding: 11px;
+            margin: 8px 0;
+            border-radius: 20px;
+            border: 1px solid #ddd;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .register-box input:focus {
+            border-color: #ff7a00;
+            outline: none;
+            box-shadow: 0 0 5px rgba(255, 122, 0, 0.5);
+        }
+
+        .register-box button {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #ff7a00, #ff3c00);
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 12px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .register-box button:hover {
+            background: linear-gradient(135deg, #ff9a2a, #ff5a1f);
+            transform: scale(1.03);
+        }
+
+        .register-box p {
+            text-align: center;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        .register-box a {
+            color: #ff7a00;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .register-box a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="register-box">
+
+        <!-- LOGO -->
+        <img src="high-resolution-color-logo_-_No_bg-removebg-preview.png" class="logo">
+
+        <h2>Registrati</h2>
+
+        <form>
+            <input type="text" placeholder="Nome" required>
+            <input type="text" placeholder="Cognome" required>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <input type="password" placeholder="Conferma Password" required>
+
+            <button type="submit">Crea Account</button>
+        </form>
+
+        <p>Hai già un account? <a href="login.html">Accedi</a></p>
+    </div>
+
+</body>
+
+</html>
